@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
 | [0045-jump-game-ii](./0045-jump-game-ii) |
 | [0046-permutations](./0046-permutations) |
+| [0047-permutations-ii](./0047-permutations-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [0016-3sum-closest](./0016-3sum-closest) |
 | [0018-4sum](./0018-4sum) |
+| [0047-permutations-ii](./0047-permutations-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](./0039-combination-sum) |
 | [0040-combination-sum-ii](./0040-combination-sum-ii) |
 | [0046-permutations](./0046-permutations) |
+| [0047-permutations-ii](./0047-permutations-ii) |
 ## Linked List
 |  |
 | ------- |
