@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0224-basic-calculator](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0024-swap-nodes-in-pairs](./0024-swap-nodes-in-pairs) |
 ## Graph Theory
 |  |
 | ------- |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](./0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) |
+| [0024-swap-nodes-in-pairs](./0024-swap-nodes-in-pairs) |
 ## Divide and Conquer
 |  |
 | ------- |
