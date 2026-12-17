@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
+| [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](./0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](./0022-generate-parentheses) |
+| [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words) |
 ## Stack
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1652-defuse-the-bomb](https://github.com/themishra0907/LeetCode-Solutions/tree/master/1652-defuse-the-bomb) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words) |
 ## Enumeration
 |  |
 | ------- |
