@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](./0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
+| [0044-wildcard-matching](./0044-wildcard-matching) |
 ## Ordered Set
 |  |
 | ------- |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 | [0038-count-and-say](./0038-count-and-say) |
 | [0043-multiply-strings](./0043-multiply-strings) |
+| [0044-wildcard-matching](./0044-wildcard-matching) |
 ## Stack
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0024-swap-nodes-in-pairs](./0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](./0044-wildcard-matching) |
 ## Graph Theory
 |  |
 | ------- |
@@ -255,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/themishra0907/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [0011-container-with-most-water](./0011-container-with-most-water) |
+| [0044-wildcard-matching](./0044-wildcard-matching) |
 ## Bracket Sequences
 |  |
 | ------- |
