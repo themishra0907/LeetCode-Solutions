@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](./0016-3sum-closest) |
 | [0018-4sum](./0018-4sum) |
 | [0027-remove-element](./0027-remove-element) |
+| [0031-next-permutation](./0031-next-permutation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](./0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](./0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](./0027-remove-element) |
+| [0031-next-permutation](./0031-next-permutation) |
 ## Sorting
 |  |
 | ------- |
