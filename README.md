@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/themishra0907/LeetCode-Solutions/tree/master/1510-stone-game-iv) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [0043-multiply-strings](./0043-multiply-strings) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 | [0038-count-and-say](./0038-count-and-say) |
+| [0043-multiply-strings](./0043-multiply-strings) |
 ## Stack
 |  |
 | ------- |
@@ -311,4 +313,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](./0043-multiply-strings) |
 <!---LeetCode Topics End-->
