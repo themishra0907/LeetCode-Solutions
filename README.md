@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3620-network-recovery-pathways](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3620-network-recovery-pathways) |
+| [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) |
 ## Shortest Path
 |  |
 | ------- |
@@ -250,4 +251,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](./0019-remove-nth-node-from-end-of-list) |
+| [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
