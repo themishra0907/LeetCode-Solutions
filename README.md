@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](./0040-combination-sum-ii) |
 | [0041-first-missing-positive](./0041-first-missing-positive) |
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
+| [0045-jump-game-ii](./0045-jump-game-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
 | [0044-wildcard-matching](./0044-wildcard-matching) |
+| [0045-jump-game-ii](./0045-jump-game-ii) |
 ## Ordered Set
 |  |
 | ------- |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/themishra0907/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [0011-container-with-most-water](./0011-container-with-most-water) |
 | [0044-wildcard-matching](./0044-wildcard-matching) |
+| [0045-jump-game-ii](./0045-jump-game-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
