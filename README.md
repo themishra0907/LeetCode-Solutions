@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](./0039-combination-sum) |
 | [0040-combination-sum-ii](./0040-combination-sum-ii) |
 | [0041-first-missing-positive](./0041-first-missing-positive) |
+| [0042-trapping-rain-water](./0042-trapping-rain-water) |
 ## Two Pointers
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](./0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](./0027-remove-element) |
 | [0031-next-permutation](./0031-next-permutation) |
+| [0042-trapping-rain-water](./0042-trapping-rain-water) |
 ## Sorting
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3620-network-recovery-pathways) |
 | [0022-generate-parentheses](./0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](./0042-trapping-rain-water) |
 ## Ordered Set
 |  |
 | ------- |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0678-valid-parenthesis-string](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](./0042-trapping-rain-water) |
 ## Recursion
 |  |
 | ------- |
@@ -303,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](./0037-sudoku-solver) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](./0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
