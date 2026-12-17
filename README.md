@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [0043-multiply-strings](./0043-multiply-strings) |
+| [0048-rotate-image](./0048-rotate-image) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](./0045-jump-game-ii) |
 | [0046-permutations](./0046-permutations) |
 | [0047-permutations-ii](./0047-permutations-ii) |
+| [0048-rotate-image](./0048-rotate-image) |
 ## Two Pointers
 |  |
 | ------- |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](./0036-valid-sudoku) |
 | [0037-sudoku-solver](./0037-sudoku-solver) |
+| [0048-rotate-image](./0048-rotate-image) |
 ## Algorithm X
 |  |
 | ------- |
