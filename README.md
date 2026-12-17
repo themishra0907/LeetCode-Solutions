@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/themishra0907/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3620-network-recovery-pathways](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3620-network-recovery-pathways) |
+| [0022-generate-parentheses](./0022-generate-parentheses) |
 ## Ordered Set
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](./0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](./0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](./0022-generate-parentheses) |
 ## Stack
 |  |
 | ------- |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](./0022-generate-parentheses) |
 ## Linked List
 |  |
 | ------- |
