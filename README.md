@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](./0011-container-with-most-water) |
 | [0016-3sum-closest](./0016-3sum-closest) |
 | [0018-4sum](./0018-4sum) |
+| [0027-remove-element](./0027-remove-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](./0016-3sum-closest) |
 | [0018-4sum](./0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](./0019-remove-nth-node-from-end-of-list) |
+| [0027-remove-element](./0027-remove-element) |
 ## Sorting
 |  |
 | ------- |
