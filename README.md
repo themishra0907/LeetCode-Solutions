@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](./0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](./0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](./0035-search-insert-position) |
+| [0036-valid-sudoku](./0036-valid-sudoku) |
 ## Two Pointers
 |  |
 | ------- |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](./0036-valid-sudoku) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -278,4 +280,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](./0036-valid-sudoku) |
 <!---LeetCode Topics End-->
