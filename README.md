@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](./0046-permutations) |
 | [0047-permutations-ii](./0047-permutations-ii) |
 | [0048-rotate-image](./0048-rotate-image) |
+| [0049-group-anagrams](./0049-group-anagrams) |
 ## Two Pointers
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](./0016-3sum-closest) |
 | [0018-4sum](./0018-4sum) |
 | [0047-permutations-ii](./0047-permutations-ii) |
+| [0049-group-anagrams](./0049-group-anagrams) |
 ## Binary Search
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](./0036-valid-sudoku) |
 | [0037-sudoku-solver](./0037-sudoku-solver) |
 | [0041-first-missing-positive](./0041-first-missing-positive) |
+| [0049-group-anagrams](./0049-group-anagrams) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](./0038-count-and-say) |
 | [0043-multiply-strings](./0043-multiply-strings) |
 | [0044-wildcard-matching](./0044-wildcard-matching) |
+| [0049-group-anagrams](./0049-group-anagrams) |
 ## Stack
 |  |
 | ------- |
