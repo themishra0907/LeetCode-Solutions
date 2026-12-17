@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3620-network-recovery-pathways](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3620-network-recovery-pathways) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](./3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [0011-container-with-most-water](./0011-container-with-most-water) |
 ## Two Pointers
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/themishra0907/LeetCode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/themishra0907/LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [0011-container-with-most-water](./0011-container-with-most-water) |
 ## Sorting
 |  |
 | ------- |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/themishra0907/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [0011-container-with-most-water](./0011-container-with-most-water) |
 ## Bracket Sequences
 |  |
 | ------- |
