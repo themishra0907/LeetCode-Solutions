@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3620-network-recovery-pathways](https://github.com/themishra0907/LeetCode-Solutions/tree/master/3620-network-recovery-pathways) |
 | [0022-generate-parentheses](./0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 ## Ordered Set
 |  |
 | ------- |
@@ -138,12 +139,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](./0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words) |
+| [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 ## Stack
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0224-basic-calculator](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0678-valid-parenthesis-string](https://github.com/themishra0907/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [0032-longest-valid-parentheses](./0032-longest-valid-parentheses) |
 ## Recursion
 |  |
 | ------- |
