@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](./0047-permutations-ii) |
 | [0048-rotate-image](./0048-rotate-image) |
 | [0049-group-anagrams](./0049-group-anagrams) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](./3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
 | [0044-wildcard-matching](./0044-wildcard-matching) |
 | [0045-jump-game-ii](./0045-jump-game-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](./3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Ordered Set
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/themishra0907/LeetCode-Solutions/tree/master/1140-stone-game-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](./3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -338,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](./0043-multiply-strings) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](./3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
