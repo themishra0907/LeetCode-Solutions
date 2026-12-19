@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](./0049-group-anagrams) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](./3500-minimum-cost-to-divide-array-into-subarrays) |
 | [0059-spiral-matrix-ii](./0059-spiral-matrix-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](./1961-check-if-string-is-a-prefix-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](./0027-remove-element) |
 | [0031-next-permutation](./0031-next-permutation) |
 | [0042-trapping-rain-water](./0042-trapping-rain-water) |
+| [1961-check-if-string-is-a-prefix-of-array](./1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](./0043-multiply-strings) |
 | [0044-wildcard-matching](./0044-wildcard-matching) |
 | [0049-group-anagrams](./0049-group-anagrams) |
+| [1961-check-if-string-is-a-prefix-of-array](./1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
 | ------- |
