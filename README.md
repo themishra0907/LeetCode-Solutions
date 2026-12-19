@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](./0048-rotate-image) |
 | [0049-group-anagrams](./0049-group-anagrams) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](./3500-minimum-cost-to-divide-array-into-subarrays) |
+| [0054-spiral-matrix](./0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](./0059-spiral-matrix-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](./1961-check-if-string-is-a-prefix-of-array) |
 ## Two Pointers
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](./0036-valid-sudoku) |
 | [0037-sudoku-solver](./0037-sudoku-solver) |
 | [0048-rotate-image](./0048-rotate-image) |
+| [0054-spiral-matrix](./0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](./0059-spiral-matrix-ii) |
 ## Algorithm X
 |  |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](./0043-multiply-strings) |
+| [0054-spiral-matrix](./0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](./0059-spiral-matrix-ii) |
 ## Li Chao Tree
 |  |
